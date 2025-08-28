@@ -9,6 +9,7 @@
 UserSettings/
 Assets/
 Library/
+.plastic/
 
 # Cache de paquetes
 [Pp]ackages/com.unity.package-manager/
