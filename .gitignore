@@ -1,0 +1,64 @@
+# === Unity ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+Assets/
+Library/
+
+# Cache de paquetes
+[Pp]ackages/com.unity.package-manager/
+
+# Cache de compilación
+[Bb]in/
+[Bb]uilds*/
+[Bb]uildReport/
+[Bb]uildArtifacts/
+
+# Archivos autogenerados
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Visual Studio cache
+.vs/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Asset meta data debería estar en git, no ignorar
+# Si hay .meta sin asset correspondiente, mejor borrarlo
+# !*.meta
+
+# Unity3D Generated File On Crash Reports
+sysinfo.txt
+
+# Caches de builds y profiling
+*.stackdump
+*.apk
+*.aab
+*.unitypackage
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
